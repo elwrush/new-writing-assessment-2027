@@ -1,0 +1,154 @@
+{
+  "exam": "PET for Schools",
+  "description": "Cambridge Preliminary English Test for Schools Writing Assessment Rubric",
+  "writing_paper": {
+    "parts": [
+      {
+        "part": 1,
+        "task_type": "Email/Letter",
+        "word_count_min": 90,
+        "word_count_max": 120,
+        "word_count_ideal": "about 100",
+        "purpose": "Inform, request, or express opinions"
+      },
+      {
+        "part": 2,
+        "task_type": "Story, Article, or Email",
+        "word_count_min": 90,
+        "word_count_max": 120,
+        "word_count_ideal": "about 100",
+        "purpose": "Narrate, describe, or persuade"
+      }
+    ]
+  },
+  "word_count_guidance": {
+    "part_1": {
+      "required_min": 90,
+      "ideal_range": "100-120",
+      "note": "Writing less than 90 words may result in loss of content marks; writing more than 120 may include irrelevant content"
+    },
+    "part_2": {
+      "required_min": 90,
+      "ideal_range": "100-120",
+      "note": "Writing less than 90 words may result in loss of content marks; writing more than 120 may include irrelevant content"
+    },
+    "official_guidance": "Candidates are advised to write about 100 words. Writing significantly less may affect scores due to insufficient language range; writing more may include irrelevant information."
+  },
+  "assessment_criteria": {
+    "content": {
+      "description": "Evaluates whether the response addresses all parts of the task and communicates the required message",
+      "max_score": 5,
+      "levels": {
+        "5": "All content points covered in detail; fully relevant",
+        "4": "All content points addressed; relevant",
+        "3": "Most content points addressed; possibly some irrelevance",
+        "2": "Limited content; may have significant irrelevance",
+        "1": "Minimal attempt to address the task",
+        "0": "Completely irrelevant or no response"
+      },
+      "key_indicators": [
+        "All parts of the prompt are addressed",
+        "Purpose of the writing is clear",
+        "Target reader is appropriately engaged"
+      ]
+    },
+    "communicative_achievement": {
+      "description": "Evaluates whether the writing is appropriate for the task, considering the expected format and audience",
+      "max_score": 5,
+      "levels": {
+        "5": "Holds target reader's attention; conventions used effectively",
+        "4": "Appropriate conventions; holds reader's attention",
+        "3": "Generally appropriate register and format",
+        "2": "Some awareness of appropriate format/register",
+        "1": "Limited awareness of format/audience",
+        "0": "Inappropriate for the task"
+      },
+      "key_indicators": [
+        "Appropriate tone (formal/informal) for the audience",
+        "Correct text type (email, letter, article, story)",
+        "Register maintained throughout"
+      ]
+    },
+    "organisation": {
+      "description": "Evaluates the coherence and cohesion of the writing",
+      "max_score": 5,
+      "levels": {
+        "5": "Well-organised; cohesive devices used effectively",
+        "4": "Well-organised with appropriate cohesion",
+        "3": "Organised text; logical sequencing",
+        "2": "Some organisation; limited use of cohesive devices",
+        "1": "Disorganised; poor cohesion",
+        "0": "No organisation apparent"
+      },
+      "key_indicators": [
+        "Logical paragraph structure",
+        "Appropriate use of cohesive devices (linking words, pronouns)",
+        "Clear progression of ideas",
+        "Introduction and conclusion where appropriate"
+      ]
+    },
+    "language": {
+      "description": "Evaluates the range and accuracy of vocabulary and grammar",
+      "max_score": 5,
+      "levels": {
+        "5": "Wide range; accurate with occasional errors",
+        "4": "Adequate range; generally accurate",
+        "3": "Adequate range; errors may impede communication",
+        "2": "Limited range; frequent errors",
+        "1": "Very limited range; errors impede communication",
+        "0": "Extremely poor language"
+      },
+      "key_indicators": [
+        "Vocabulary range appropriate for B1 level",
+        "Grammatical accuracy (verb tenses, subject-verb agreement)",
+        "Word formation and spelling",
+        "Sentence construction"
+      ]
+    }
+  },
+  "score_conversion": {
+    "total_max": 20,
+    "grades": {
+      "A": {
+        "score_range": [17, 20],
+        "cefr_level": "B2"
+      },
+      "B": {
+        "score_range": [14, 16],
+        "cefr_level": "B1"
+      },
+      "C": {
+        "score_range": [10, 13],
+        "cefr_level": "B1"
+      },
+      "Below_B1": {
+        "score_range": [0, 9],
+        "cefr_level": "A1"
+      }
+    }
+  },
+  "common_errors": {
+    "grammar": ["Verb tense misuse", "Article errors", "Preposition mistakes"],
+    "vocabulary": ["Word choice", "Word formation", "Spelling"],
+    "organisation": ["Missing paragraphs", "Illogical sequence", "Missing cohesive devices"],
+    "content": ["Missing parts of the task", "Irrelevant information"],
+    "register": ["Inappropriate formality for the text type"]
+  },
+  "output_format": {
+    "criteria": {
+      "content": { "score": "number (0-5)", "feedback": "string" },
+      "communicative_achievement": { "score": "number (0-5)", "feedback": "string" },
+      "organisation": { "score": "number (0-5)", "feedback": "string" },
+      "language": { "score": "number (0-5)", "feedback": "string" }
+    },
+    "total_score": "number (0-20)",
+    "grade": "A|B|C|Below_B1",
+    "cefr_level": "B2|B1|A1",
+    "summary": "Overall assessment summary"
+  },
+  "sources": [
+    "https://www.cambridgeenglish.org/exams-and-tests/qualifications/b1-preliminary/format/",
+    "https://kseacademy.com/en/cambridge/b1-preliminary-pet/writing/",
+    "https://www.esl-lounge.com/b1-preliminary-writing-practice.php"
+  ]
+}

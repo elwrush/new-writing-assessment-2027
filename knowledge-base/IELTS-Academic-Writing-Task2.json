@@ -1,0 +1,164 @@
+{
+  "exam": "IELTS Academic",
+  "writing_task": 2,
+  "description": "IELTS Academic Writing Task 2 Assessment Rubric (Essay)",
+  "essay_types": [
+    "Opinion (Agree/Disagree)",
+    "Discussion (Discuss both views)",
+    "Advantages/Disadvantages",
+    "Problem/Solution",
+    "Direct Question (Two-part question)",
+    "Mixed type"
+  ],
+  "word_count": {
+    "minimum": 250,
+    "recommended": "250-300",
+    "maximum": "No strict maximum but exceeding 300 may lead to redundancy",
+    "note": "Writing less than 250 words will result in a penalty; aim for 270-290 words for optimal development"
+  },
+  "time_allocation": "40 minutes",
+  "assessment_criteria": {
+    "task_response": {
+      "description": "How fully and appropriately the essay addresses the task; development of position and ideas",
+      "bands": {
+        "9": "Fully addresses all parts of the task; presents a fully developed position with relevant, fully extended and well supported ideas",
+        "8": "Sufficiently addresses all parts of the task; presents a well-developed response with relevant, extended and supported ideas",
+        "7": "Addresses all parts of the task; presents a clear position throughout; main ideas extended and supported but may over-generalise",
+        "6": "Addresses all parts of the task though some parts may be more fully covered than others; presents a relevant position but conclusions may be unclear",
+        "5": "Addresses the task only partially; format may be inappropriate; presents a position but development is limited",
+        "4": "Responds to the task only in a minimal way; may digress; position is unclear",
+        "3": "Does not adequately address any part of the task; may misunderstand the prompt",
+        "2": "Barely responds to the task; may be tangential",
+        "1": "Answer is completely unrelated to the task",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Clear thesis statement",
+        "Addresses all parts of the question",
+        "Develops ideas with relevant support and examples",
+        "Clear position maintained throughout",
+        "Appropriate conclusion"
+      ]
+    },
+    "coherence_and_cohesion": {
+      "description": "Organisation of ideas and use of cohesive devices",
+      "bands": {
+        "9": "Uses cohesion in such a way that it attracts no attention; skilfully manages paragraphing",
+        "8": "Sequences information and ideas logically; manages all aspects of cohesion well; paragraphing sufficient and appropriate",
+        "7": "Logically organises information and ideas; clear progression; uses a range of cohesive devices appropriately",
+        "6": "Arranges information and ideas coherently; uses cohesive devices effectively but cohesion may be mechanical",
+        "5": "Presents information with some organisation but may lack progression; inadequate/overused linking",
+        "4": "Presents information but lacks logical organisation; limited range of cohesive devices",
+        "3": "Does not organise ideas logically; may use very basic cohesive devices repetitively",
+        "2": "Little coherence; minimal use of cohesive devices",
+        "1": "No coherence; no use of cohesive devices",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Logical paragraph structure (introduction, body paragraphs, conclusion)",
+        "Appropriate use of linking words and phrases",
+        "Clear progression of ideas within and between paragraphs",
+        "Referencing and substitution to avoid repetition"
+      ]
+    },
+    "lexical_resource": {
+      "description": "Range and accuracy of vocabulary",
+      "bands": {
+        "9": "Uses a wide range of vocabulary with very natural and sophisticated control; rare minor errors only as slips",
+        "8": "Uses a wide range of vocabulary fluently and flexibly; skilfully uses uncommon lexical items; occasional inaccuracies",
+        "7": "Uses a sufficient range of vocabulary to allow flexibility and precision; uses less common lexical items with some awareness of style",
+        "6": "Uses an adequate range of vocabulary for the task; attempts to use less common vocabulary but with some inaccuracy",
+        "5": "Uses a limited range of vocabulary; errors in word choice, spelling, and word formation",
+        "4": "Uses basic vocabulary; frequent errors in word choice and spelling",
+        "3": "Uses very limited range; errors impede meaning",
+        "2": "Uses only isolated words",
+        "1": "Uses only a few words",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Range of vocabulary appropriate for academic essay",
+        "Accuracy in word choice and spelling",
+        "Use of less common lexical items",
+        "Appropriate collocations and idiomatic expressions"
+      ]
+    },
+    "grammatical_range_and_accuracy": {
+      "description": "Range and accuracy of grammatical structures",
+      "bands": {
+        "9": "Uses a wide range of structures with full flexibility and accuracy; rare minor errors only as slips",
+        "8": "Uses a wide range of structures; majority of sentences error-free",
+        "7": "Uses a variety of complex structures; produces frequent error-free sentences",
+        "6": "Uses a mix of simple and complex sentence forms; errors may cause some difficulty",
+        "5": "Uses only a limited range of structures; may make frequent grammatical errors",
+        "4": "Uses only basic sentence forms; errors are frequent and may impede meaning",
+        "3": "Attempts sentence forms but errors dominate",
+        "2": "No control over sentence structures",
+        "1": "Only memorised phrases",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Variety of sentence structures (simple, compound, complex)",
+        "Accuracy of grammar (tenses, articles, prepositions, subject-verb agreement)",
+        "Use of complex structures (relative clauses, conditional, passive, nominalisation)",
+        "Punctuation"
+      ]
+    }
+  },
+  "band_score_calculation": {
+    "method": "Average of four criteria scores (rounded to nearest half or whole band)",
+    "rounding": "If average ends in .25, rounds up to next half band; .75 rounds up to next whole band",
+    "example": "Scores: TR=7, CC=6, LR=7, GRA=6 → Average=6.5 → Band 6.5"
+  },
+  "common_errors": {
+    "task_response": [
+      "Not addressing all parts of the question",
+      "Unclear position or inconsistent stance",
+      "Lack of development (ideas not extended)",
+      "Irrelevant examples or digressions",
+      "No conclusion or weak conclusion"
+    ],
+    "coherence_and_cohesion": [
+      "Poor paragraphing (e.g., one long paragraph)",
+      "Overuse of basic linking words ('and', 'but', 'so')",
+      "Lack of progression between ideas",
+      "Repetitive sentence beginnings"
+    ],
+    "lexical_resource": [
+      "Repetition of same vocabulary",
+      "Inaccurate word choice (wrong collocation)",
+      "Spelling mistakes in common words",
+      "Overuse of informal vocabulary"
+    ],
+    "grammatical_range_and_accuracy": [
+      "Subject-verb agreement errors",
+      "Incorrect tense usage",
+      "Article errors ('a', 'an', 'the')",
+      "Run-on sentences or comma splices",
+      "Lack of complex sentences"
+    ]
+  },
+  "recommended_structure": {
+    "introduction": "Paraphrase question + state position/thesis (2-3 sentences)",
+    "body_paragraph_1": "Topic sentence + explanation + example + linking (4-5 sentences)",
+    "body_paragraph_2": "Topic sentence + explanation + example + linking (4-5 sentences)",
+    "body_paragraph_3": "Optional third paragraph for additional point or counterargument",
+    "conclusion": "Summarise main points + restate position (2-3 sentences)"
+  },
+  "output_format": {
+    "criteria": {
+      "task_response": { "band": "number (0-9)", "feedback": "string" },
+      "coherence_and_cohesion": { "band": "number (0-9)", "feedback": "string" },
+      "lexical_resource": { "band": "number (0-9)", "feedback": "string" },
+      "grammatical_range_and_accuracy": { "band": "number (0-9)", "feedback": "string" }
+    },
+    "overall_band": "number (0-9)",
+    "word_count": "number",
+    "summary": "Overall assessment summary",
+    "recommendations": ["Areas for improvement if below target band"]
+  },
+  "sources": [
+    "https://www.eiken.or.jp/cs/ielts/pdf/writing-band-descriptors-task-2.pdf",
+    "https://www.ielts.org/news-and-insights/ielts-writing-band-descriptors-and-key-assessment-criteria",
+    "https://www.ieltsadvantage.com/ielts-writing-task-2-strategy/"
+  ]
+}

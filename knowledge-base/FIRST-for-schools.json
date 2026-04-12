@@ -1,0 +1,194 @@
+{
+  "exam": "FIRST for Schools",
+  "description": "Cambridge B2 First for Schools Writing Assessment Rubric",
+  "writing_paper": {
+    "parts": [
+      {
+        "part": 1,
+        "task_type": "Essay",
+        "word_count_min": 140,
+        "word_count_max": 190,
+        "word_count_ideal": "140-190",
+        "purpose": "Give opinion, discuss given ideas, add own idea",
+        "compulsory": true
+      },
+      {
+        "part": 2,
+        "task_type": "Article, Email/Letter, Review, Story",
+        "word_count_min": 140,
+        "word_count_max": 190,
+        "word_count_ideal": "140-190",
+        "purpose": "Communicate in a specific genre for a given audience",
+        "compulsory": false,
+        "choice": "One from three options (excluding set text)"
+      }
+    ]
+  },
+  "assessment_criteria": {
+    "content": {
+      "description": "Evaluates whether the response addresses all parts of the task and communicates the required message",
+      "max_score": 5,
+      "levels": {
+        "5": "All content points covered fully; target reader fully informed",
+        "4": "All content points addressed; target reader informed",
+        "3": "Most content points addressed; target reader generally informed",
+        "2": "Limited content; target reader may be missing key information",
+        "1": "Minimal attempt to address the task",
+        "0": "Completely irrelevant or no response"
+      },
+      "key_indicators": [
+        "All parts of the prompt are addressed",
+        "All required information is included",
+        "No irrelevant information",
+        "Target reader is fully informed"
+      ]
+    },
+    "communicative_achievement": {
+      "description": "Evaluates whether the writing is appropriate for the task, using appropriate conventions and register",
+      "max_score": 5,
+      "levels": {
+        "5": "Uses conventions of the communicative task effectively; holds target reader's attention",
+        "4": "Appropriate conventions; holds reader's attention",
+        "3": "Generally appropriate register and format",
+        "2": "Some awareness of appropriate format/register",
+        "1": "Limited awareness of format/audience",
+        "0": "Inappropriate for the task"
+      },
+      "key_indicators": [
+        "Appropriate tone (formal, neutral, informal) for the audience",
+        "Correct text type conventions (e.g., essay structure, letter format)",
+        "Register maintained throughout",
+        "Holds target reader's attention"
+      ]
+    },
+    "organisation": {
+      "description": "Evaluates the coherence and cohesion of the writing",
+      "max_score": 5,
+      "levels": {
+        "5": "Well-organised; cohesive devices used effectively; logical progression",
+        "4": "Well-organised with appropriate cohesion",
+        "3": "Organised text; logical sequencing",
+        "2": "Some organisation; limited use of cohesive devices",
+        "1": "Disorganised; poor cohesion",
+        "0": "No organisation apparent"
+      },
+      "key_indicators": [
+        "Logical paragraph structure",
+        "Appropriate use of cohesive devices (linking words, pronouns, referencing)",
+        "Clear progression of ideas",
+        "Introduction and conclusion where appropriate",
+        "Balanced attention to each idea"
+      ]
+    },
+    "language": {
+      "description": "Evaluates the range and accuracy of vocabulary and grammar at B2 level",
+      "max_score": 5,
+      "levels": {
+        "5": "Wide range of vocabulary and grammatical structures; accurate with occasional errors",
+        "4": "Adequate range; generally accurate",
+        "3": "Adequate range; errors may impede communication",
+        "2": "Limited range; frequent errors",
+        "1": "Very limited range; errors impede communication",
+        "0": "Extremely poor language"
+      },
+      "key_indicators": [
+        "Range of vocabulary, including less common lexis",
+        "Grammatical accuracy (verb tenses, complex structures)",
+        "Word formation and spelling",
+        "Sentence construction variety",
+        "Appropriate use of idiomatic expressions"
+      ]
+    }
+  },
+  "score_conversion": {
+    "total_max": 40,
+    "grades": {
+      "A": {
+        "score_range": [34, 40],
+        "cefr_level": "C1"
+      },
+      "B": {
+        "score_range": [28, 33],
+        "cefr_level": "B2"
+      },
+      "C": {
+        "score_range": [24, 27],
+        "cefr_level": "B2"
+      },
+      "Below_B2": {
+        "score_range": [0, 23],
+        "cefr_level": "B1"
+      }
+    }
+  },
+  "word_count_guidance": {
+    "part_1": {
+      "required_min": 140,
+      "required_max": 190,
+      "ideal_range": "160-180",
+      "note": "Writing less than 140 words may result in loss of content marks; writing more than 190 may include irrelevant content and increase errors"
+    },
+    "part_2": {
+      "required_min": 140,
+      "required_max": 190,
+      "ideal_range": "160-180",
+      "note": "Writing less than 140 words may result in loss of content marks; writing more than 190 may include irrelevant content and increase errors"
+    },
+    "official_guidance": "Candidates are asked to write 140–190 words for both Part 1 and Part 2. Counting words wastes time; practice estimating length."
+  },
+  "common_errors": {
+    "grammar": [
+      "Verb tense misuse in complex sentences",
+      "Article errors with abstract nouns",
+      "Preposition mistakes",
+      "Relative clause errors"
+    ],
+    "vocabulary": [
+      "Inappropriate word choice for B2 level",
+      "Overuse of simple vocabulary",
+      "Spelling errors with less common words",
+      "Incorrect collocations"
+    ],
+    "organisation": [
+      "Poor paragraphing",
+      "Weak linking between ideas",
+      "Lack of clear introduction/conclusion",
+      "Unbalanced development of points"
+    ],
+    "content": [
+      "Missing one of the required content points",
+      "Adding irrelevant information",
+      "Not fully addressing the essay question",
+      "Failing to include own idea in Part 1"
+    ],
+    "register": [
+      "Inconsistent formality within a text",
+      "Using informal language in a formal essay",
+      "Inappropriate openings/closings for genre"
+    ]
+  },
+  "assessment_guidance": {
+    "minimum_for_pass": "Score of 24 or higher total (grade C) indicates B2 level ability",
+    "holistic_scoring": "Each criterion is assessed independently; scores are combined for each part, then summed",
+    "cefr_alignment": "B2 First for Schools tests B2 level English; scores can indicate C1 level for high performance"
+  },
+  "output_format": {
+    "criteria": {
+      "content": { "score": "number (0-5)", "feedback": "string" },
+      "communicative_achievement": { "score": "number (0-5)", "feedback": "string" },
+      "organisation": { "score": "number (0-5)", "feedback": "string" },
+      "language": { "score": "number (0-5)", "feedback": "string" }
+    },
+    "total_score": "number (0-40)",
+    "grade": "A|B|C|Below_B2",
+    "cefr_level": "C1|B2|B1",
+    "word_count": "number",
+    "summary": "Overall assessment summary",
+    "recommendations": ["Areas for improvement if below B2 level"]
+  },
+  "sources": [
+    "https://www.cambridgeenglish.org/exams-and-tests/qualifications/first/format/",
+    "https://www.cambridgeenglish.org/Images/167792-b2-first-for-schools-handbook.pdf",
+    "https://www.cambridgeenglish.org/Images/600975-teacher-guide-for-writing-b2-first-for-schools.pdf"
+  ]
+}

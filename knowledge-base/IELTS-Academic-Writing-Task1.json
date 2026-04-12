@@ -1,0 +1,163 @@
+{
+  "exam": "IELTS Academic",
+  "writing_task": 1,
+  "description": "IELTS Academic Writing Task 1 Assessment Rubric (Describe visual information)",
+  "task_types": [
+    "Line graph",
+    "Bar chart",
+    "Pie chart",
+    "Table",
+    "Diagram/Process",
+    "Map",
+    "Multiple graphs"
+  ],
+  "word_count": {
+    "minimum": 150,
+    "recommended": "150-200",
+    "maximum": "No strict maximum but exceeding 200 may lead to redundancy",
+    "note": "Writing less than 150 words will result in a penalty; aim for 160-180 words for optimal performance"
+  },
+  "time_allocation": "20 minutes",
+  "assessment_criteria": {
+    "task_achievement": {
+      "description": "How effectively the task is fulfilled: selecting key features, presenting accurate information, providing overview",
+      "bands": {
+        "9": "All requirements fully and appropriately satisfied; extremely rare lapses",
+        "8": "Covers all requirements; presents, highlights, and illustrates key features clearly",
+        "7": "Covers requirements; presents clear overview; key features appropriately highlighted",
+        "6": "Addresses requirements; details may be irrelevant, inappropriate, or inaccurate",
+        "5": "Generally addresses task; format may be inappropriate; may lack clear overview",
+        "4": "Attempts to address task; few key features selected; may have irrelevant information",
+        "3": "Fails to address task; may misunderstand data; limited content",
+        "2": "Answer barely related to task",
+        "1": "Answer completely unrelated to task",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Clear overview paragraph",
+        "Accurate data representation",
+        "Selection of key features",
+        "No irrelevant information",
+        "Appropriate length"
+      ]
+    },
+    "coherence_and_cohesion": {
+      "description": "Organisation of information and use of cohesive devices",
+      "bands": {
+        "9": "Message can be followed effortlessly; cohesion used subtly; skilful paragraphing",
+        "8": "Sequences information logically; manages cohesion well; appropriate paragraphing",
+        "7": "Logically organises information; clear progression; uses cohesive devices effectively",
+        "6": "Arranges information coherently; uses cohesive devices adequately but may be mechanical",
+        "5": "Presents information with some organisation but may lack progression; inadequate/overused linking",
+        "4": "Presents information but lacks logical organisation; limited range of cohesive devices",
+        "3": "Does not organise ideas logically; may use very basic cohesive devices repetitively",
+        "2": "Little coherence; minimal use of cohesive devices",
+        "1": "No coherence; no use of cohesive devices",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Logical paragraph structure (introduction, overview, details)",
+        "Appropriate use of linking words",
+        "Clear progression of ideas",
+        "Referencing and substitution"
+      ]
+    },
+    "lexical_resource": {
+      "description": "Range and accuracy of vocabulary",
+      "bands": {
+        "9": "Full flexibility and precise use; wide range of vocabulary used accurately",
+        "8": "Wide resource; fluent and flexible use; few inaccuracies",
+        "7": "Sufficient range; some less common items; occasional inaccuracies",
+        "6": "Adequate range; errors in word choice, spelling, or word formation",
+        "5": "Limited range; noticeable errors in spelling/word formation",
+        "4": "Basic vocabulary; frequent errors in word choice and spelling",
+        "3": "Very limited range; errors impede meaning",
+        "2": "Only isolated words",
+        "1": "Only a few words",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Range of vocabulary for describing trends, comparisons, proportions",
+        "Accuracy in word choice and spelling",
+        "Use of less common lexical items",
+        "Appropriate collocations"
+      ]
+    },
+    "grammatical_range_and_accuracy": {
+      "description": "Range and accuracy of grammatical structures",
+      "bands": {
+        "9": "Wide range of structures used with full flexibility and accuracy",
+        "8": "Wide range of structures; majority of sentences error-free",
+        "7": "Variety of complex structures; produces frequent error-free sentences",
+        "6": "Mix of simple and complex structures; errors may cause some difficulty",
+        "5": "Limited range of structures; may make frequent grammatical errors",
+        "4": "Only basic sentence forms; errors are frequent and may impede meaning",
+        "3": "Attempts sentence forms but errors dominate",
+        "2": "No control over sentence structures",
+        "1": "Only memorised phrases",
+        "0": "No response"
+      },
+      "key_indicators": [
+        "Variety of sentence structures (simple, compound, complex)",
+        "Accuracy of grammar (tenses, articles, prepositions, subject-verb agreement)",
+        "Use of complex structures (relative clauses, conditional, passive)",
+        "Punctuation"
+      ]
+    }
+  },
+  "band_score_calculation": {
+    "method": "Average of four criteria scores (rounded to nearest half or whole band)",
+    "rounding": "If average ends in .25, rounds up to next half band; .75 rounds up to next whole band",
+    "example": "Scores: TA=7, CC=6, LR=6, GRA=7 → Average=6.5 → Band 6.5"
+  },
+  "common_errors": {
+    "task_achievement": [
+      "Missing overview paragraph",
+      "Describing every detail instead of selecting key features",
+      "Including personal opinion or conclusion",
+      "Misinterpreting data"
+    ],
+    "coherence_and_cohesion": [
+      "No paragraphing or illogical paragraph breaks",
+      "Overuse of basic linking words (e.g., 'and', 'but', 'so')",
+      "Lack of referencing leading to repetition",
+      "Illogical order of details"
+    ],
+    "lexical_resource": [
+      "Repetition of same vocabulary",
+      "Inaccurate word choice for data description",
+      "Spelling mistakes in key terms",
+      "Inappropriate use of synonyms that distort meaning"
+    ],
+    "grammatical_range_and_accuracy": [
+      "Incorrect tense usage (e.g., mixing past and present)",
+      "Article errors ('a', 'an', 'the')",
+      "Preposition errors ('in', 'at', 'on')",
+      "Run-on sentences or sentence fragments"
+    ]
+  },
+  "recommended_structure": {
+    "introduction": "Paraphrase the question (1-2 sentences)",
+    "overview": "Summarise main trends/differences/stages (2-3 sentences)",
+    "detail_paragraph_1": "Describe key features in logical order (3-4 sentences)",
+    "detail_paragraph_2": "Describe remaining key features (3-4 sentences)",
+    "note": "No conclusion needed"
+  },
+  "output_format": {
+    "criteria": {
+      "task_achievement": { "band": "number (0-9)", "feedback": "string" },
+      "coherence_and_cohesion": { "band": "number (0-9)", "feedback": "string" },
+      "lexical_resource": { "band": "number (0-9)", "feedback": "string" },
+      "grammatical_range_and_accuracy": { "band": "number (0-9)", "feedback": "string" }
+    },
+    "overall_band": "number (0-9)",
+    "word_count": "number",
+    "summary": "Overall assessment summary",
+    "recommendations": ["Areas for improvement if below target band"]
+  },
+  "sources": [
+    "https://takeielts.britishcouncil.org/sites/default/files/ielts_writing_band_descriptors.pdf",
+    "https://www.ielts.org/for-test-takers/test-format",
+    "https://www.ieltsadvantage.com/the-ultimate-guide-to-ielts-writing-task-1-academic-for-beginners-in-2025/"
+  ]
+}

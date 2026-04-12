@@ -1,0 +1,182 @@
+{
+  "exam": "KEY for Schools",
+  "description": "Cambridge Key English Test for Schools Writing Assessment Rubric",
+  "writing_paper": {
+    "parts": [
+      {
+        "part": 6,
+        "task_type": "Email or Note",
+        "word_count_min": 25,
+        "word_count_ideal": "25-40",
+        "purpose": "Write a short email or note responding to a situation"
+      },
+      {
+        "part": 7,
+        "task_type": "Story",
+        "word_count_min": 35,
+        "word_count_ideal": "35-45",
+        "purpose": "Write a story based on picture prompts"
+      }
+    ]
+  },
+  "assessment_criteria": {
+    "content": {
+      "description": "Evaluates whether the response addresses all parts of the task and communicates the required message",
+      "max_score": 5,
+      "min_pass_score": 3,
+      "levels": {
+        "5": "All content points covered fully; appropriate to task",
+        "4": "All content points addressed; appropriate",
+        "3": "Main content points addressed; generally relevant",
+        "2": "Some content covered; may miss key points",
+        "1": "Very limited content; may not address task",
+        "0": "No response or completely irrelevant"
+      },
+      "key_indicators": [
+        "All parts of the prompt are addressed",
+        "All required information is included",
+        "Purpose of writing is clear"
+      ]
+    },
+    "communicative_achievement": {
+      "description": "Evaluates whether the writing is appropriate for the task and audience",
+      "max_score": 5,
+      "min_pass_score": 3,
+      "levels": {
+        "5": "Appropriate conventions used consistently; effective communication",
+        "4": "Appropriate conventions; clear communication",
+        "3": "Generally appropriate format and register",
+        "2": "Some awareness of format; inconsistent register",
+        "1": "Limited awareness of appropriate format",
+        "0": "Inappropriate for the task"
+      },
+      "key_indicators": [
+        "Appropriate tone for the intended audience",
+        "Correct text type format (email, note, story format)",
+        "Register appropriate for the situation"
+      ]
+    },
+    "organisation": {
+      "description": "Evaluates the coherence and cohesion of the writing",
+      "max_score": 5,
+      "min_pass_score": 3,
+      "levels": {
+        "5": "Well-organised; clear logical sequence",
+        "4": "Organised; logical sequence",
+        "3": "Generally organised; coherent overall",
+        "2": "Some organisation; may lack coherence",
+        "1": "Limited organisation; disjointed",
+        "0": "No organisation apparent"
+      },
+      "key_indicators": [
+        "Logical ordering of ideas",
+        "Clear beginning and ending",
+        "Simple cohesive devices used appropriately"
+      ]
+    },
+    "language": {
+      "description": "Evaluates the range and accuracy of vocabulary and grammar at A2 level",
+      "max_score": 5,
+      "min_pass_score": 3,
+      "levels": {
+        "5": "Good range of vocabulary; accurate with minor errors",
+        "4": "Adequate vocabulary; generally accurate",
+        "3": "Basic vocabulary; errors don't impede communication",
+        "2": "Limited vocabulary; frequent errors",
+        "1": "Very limited range; errors impede communication",
+        "0": "Extremely poor language"
+      },
+      "key_indicators": [
+        "Vocabulary appropriate for A2 level",
+        "Basic sentence structures attempted",
+        "Verb forms attempted (present, past, future basics)",
+        "Spelling and word formation at A2 level"
+      ]
+    }
+  },
+  "score_conversion": {
+    "total_max": 10,
+    "total_min": 0,
+    "grades": {
+      "Pass_with_Merit": {
+        "score_range": [5, 5],
+        "description": "Strong performance across all criteria"
+      },
+      "Pass": {
+        "score_range": [4, 4],
+        "description": "Solid performance meeting all criteria"
+      },
+      "Pass": {
+        "score_range": [3, 3],
+        "description": "Borderline pass; meets minimum A2 standard"
+      },
+      "Below_Standard": {
+        "score_range": [0, 2],
+        "description": "Does not meet A2 standard"
+      }
+    },
+    "cefr_level_target": "A2"
+  },
+  "word_count_guidance": {
+    "part_6": {
+      "required_min": 25,
+      "ideal_range": "25-40",
+      "note": "Writing less than 25 words may result in loss of content marks"
+    },
+    "part_7": {
+      "required_min": 35,
+      "ideal_range": "35-45",
+      "note": "Writing less than 35 words may result in loss of content marks"
+    }
+  },
+  "common_errors": {
+    "grammar": [
+      "Subject-verb agreement errors",
+      "Basic tense confusion (present vs past)",
+      "Missing articles",
+      "Incorrect word order in questions"
+    ],
+    "vocabulary": [
+      "Basic word choice at A2 level",
+      "Simple spelling errors",
+      "Confusion of similar-sounding words"
+    ],
+    "organisation": [
+      "Single paragraph despite multiple points",
+      "Ideas not in logical order",
+      "Missing or unclear ending"
+    ],
+    "content": [
+      "Missing one or more required pieces of information",
+      "Going significantly over or under word count",
+      "Not following the prompt correctly"
+    ],
+    "register": [
+      "Mixing formal and informal language inappropriately",
+      "Wrong tone for the text type"
+    ]
+  },
+  "assessment_guidance": {
+    "minimum_for_pass": "Score of 3 or higher on each criterion indicates A2 level ability",
+    "holistic_scoring": "Each criterion is assessed independently then combined for overall result",
+    "cefr_alignment": "KEY for Schools tests A2 level English; scores reflect readiness for PET at B1"
+  },
+  "output_format": {
+    "criteria": {
+      "content": { "score": "number (0-5)", "feedback": "string" },
+      "communicative_achievement": { "score": "number (0-5)", "feedback": "string" },
+      "organisation": { "score": "number (0-5)", "feedback": "string" },
+      "language": { "score": "number (0-5)", "feedback": "string" }
+    },
+    "total_score": "number (0-10)",
+    "grade": "Pass_with_Merit|Pass|Below_Standard",
+    "cefr_level": "A2",
+    "word_count": "number",
+    "summary": "Overall assessment summary",
+    "recommendations": ["Areas for improvement if below pass level"]
+  },
+  "sources": [
+    "https://www.cambridgeenglish.org/exams-and-tests/qualifications/key/format/",
+    "https://www.cambridgeenglish.org/Images/557750-a2-key-for-schools-information-for-candidates.pdf"
+  ]
+}

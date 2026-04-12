@@ -1,0 +1,16 @@
+[
+  {
+    "name": "handwriting-ocr",
+    "version": "1.0.0",
+    "description": "Extracts student IDs and handwritten text from image folders using Qwen2.5-VL-32B via OpenRouter API",
+    "trigger_phrases": ["ocr", "handwriting", "extract student id", "scan response sheets"],
+    "path": "skills/handwriting-ocr"
+  },
+  {
+    "name": "red-green-tdd",
+    "version": "1.0.0",
+    "description": "Enforces red/green test-driven development using pytest and Ruff. Write failing tests first (red), implement until tests pass (green), then lint.",
+    "trigger_phrases": ["tdd", "test-driven", "red green", "write tests first", "pytest"],
+    "path": "skills/red-green-tdd"
+  }
+]
