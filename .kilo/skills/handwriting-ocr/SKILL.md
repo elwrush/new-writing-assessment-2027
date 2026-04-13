@@ -1,3 +1,17 @@
+---
+name: handwriting-ocr
+description: Extracts student IDs and handwritten text from image folders using Qwen2.5-VL-32B via OpenRouter API
+license: MIT
+metadata:
+  author: writing-assessment-team
+  version: 1.0.0
+trigger_phrases:
+  - ocr
+  - handwriting
+  - extract student id
+  - scan response sheets
+---
+
 # Handwriting OCR Pipeline
 
 ## Metadata
